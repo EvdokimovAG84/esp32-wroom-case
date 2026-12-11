@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.FCBak
+*.tmp
+*.gcode
+*.bgcode
+.venv/
+.DS_Store
+Thumbs.db
